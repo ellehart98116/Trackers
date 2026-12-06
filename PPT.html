@@ -375,7 +375,7 @@ section h2 .count {
 
 /* Release marker: present only when the card's substantive text changed or the card was added. */
 .rule-card[data-updated]::before,
-.trending-docs-list li[data-updated]::before,
+.trending-docs-list .ref-update-anchor[data-updated]::after,
 #litigation .fr-item[data-updated]::before {
   content: "Updated " attr(data-updated);
   display: table;
@@ -389,6 +389,13 @@ section h2 .count {
   font-weight: 700;
   letter-spacing: 0.03em;
   text-transform: uppercase;
+}
+
+.trending-docs-list .ref-update-anchor[data-updated]::after {
+  display: inline-block;
+  margin: 0 0 0 6px;
+  vertical-align: middle;
+  white-space: nowrap;
 }
 
 /* State card facelift: at-a-glance summary + consistent track sections */
@@ -1063,8 +1070,8 @@ a[href^="http"]:not([href*="ellehart98116.github.io"])::after {
 <li><a href="file:///C:/Users/ehartley/.codex/visualizations/2026/11/15/01a1e011-0303-77b3-886a-8b63ab2799f1/PFAS-Tracker-Dec-6-2026-review.html#lit-cases" class="">Cases with regulatory, scientific, or industry implications</a></li>
 </ul></li>
 </ol>
-<ol class="toc-list toc-view toc-view-simple" data-toc-view="reference" style="display:none;">
-<li><a href="file:///C:/Users/ehartley/.codex/visualizations/2026/11/15/01a1e011-0303-77b3-886a-8b63ab2799f1/PFAS-Tracker-Dec-6-2026-review.html#regulatory-analyses">Regulatory Analyses &amp; Guidance</a></li>
+<ol class="toc-list toc-view toc-view-simple" data-toc-view="reference" style="display: none;">
+<li><a href="file:///C:/Users/ehartley/.codex/visualizations/2026/11/15/01a1e011-0303-77b3-886a-8b63ab2799f1/PFAS-Tracker-Dec-6-2026-review.html#regulatory-analyses" class="">Regulatory Analyses &amp; Guidance</a></li>
 <li><a href="file:///C:/Users/ehartley/.codex/visualizations/2026/11/15/01a1e011-0303-77b3-886a-8b63ab2799f1/PFAS-Tracker-Dec-6-2026-review.html#peer-reviewed">Peer-Reviewed Research</a></li>
 </ol>
 <ol class="toc-list toc-grouped toc-view" data-toc-view="about" style="display:none;">
@@ -3619,8 +3626,8 @@ S3207-B/A8634-B would tighten the MCL to 4 ppt for PFOA/PFOS and add
 <h3 id="regulatory-analyses" style="color:#0F2A4A; font-family: Lora, Georgia, serif; font-size: 19px; margin: 24px 0 8px 0; padding-top: 22px; border-top: 2px solid #e3e8ee;">📋 Regulatory Analyses &amp; Guidance</h3>
 <p style="font-size:13px; color:#3d4856; line-height:1.55; margin: 0 0 14px 0;">Primary guidance and a small number of durable technical, litigation, and implementation references. Each item links to its source and, where applicable, the related tracker card.</p>
 <ul class="trending-docs-list" style="background: linear-gradient(135deg, #f7fbed 0%, #fdfff8 100%); border: 1px solid #d8e8b8; border-left: 4px solid var(--integral-lime); border-radius: 6px; padding: 14px 22px; margin: 0; list-style: none;">
-<li id="ref-mn-blueprint-2026" data-updated="Dec 6"><a href="https://www.pca.state.mn.us/sites/default/files/p-gen1-22j.pdf" rel="noopener" target="_blank">MPCA — Minnesota’s PFAS Blueprint: Building on Five Years of Progress (PDF)</a><div class="trending-meta"><span class="trending-date">Dec. 2, 2026</span> · Minnesota Pollution Control Agency · Statewide implementation report covering prevention, monitoring, drinking water, fish and game, and cleanup · <a href="file:///C:/Users/ehartley/.codex/visualizations/2026/11/15/01a1e011-0303-77b3-886a-8b63ab2799f1/PFAS-Tracker-Dec-6-2026-review.html#state-mn" style="color:#0a4f6f;">Related tracker card →</a></div></li>
-<li id="ref-eu-foam-transition-2026" data-updated="Dec 6"><a href="https://echa.europa.eu/view-article/-/journal_content/title/echa-weekly-2-december-2026" rel="noopener" target="_blank">ECHA — EU guidance for transitioning to fluorine-free firefighting foams</a><div class="trending-meta"><span class="trending-date">Dec. 2, 2026</span> · ECHA availability notice · Links to updated guidance in all EU languages · <a href="file:///C:/Users/ehartley/.codex/visualizations/2026/11/15/01a1e011-0303-77b3-886a-8b63ab2799f1/PFAS-Tracker-Dec-6-2026-review.html#intl-eu-afff" style="color:#0a4f6f;">Related tracker card →</a></div></li>
+<li id="ref-mn-blueprint-2026"><a href="https://www.pca.state.mn.us/sites/default/files/p-gen1-22j.pdf" rel="noopener" target="_blank">MPCA — Minnesota’s PFAS Blueprint: Building on Five Years of Progress (PDF)</a> <span class="ref-update-anchor" data-updated="Dec 6"></span><div class="trending-meta">Minnesota Pollution Control Agency · Statewide implementation report covering prevention, monitoring, drinking water, fish and game, and cleanup · <a href="file:///C:/Users/ehartley/.codex/visualizations/2026/11/15/01a1e011-0303-77b3-886a-8b63ab2799f1/PFAS-Tracker-Dec-6-2026-review.html#state-mn" style="color:#0a4f6f;">Related tracker card →</a></div></li>
+<li id="ref-eu-foam-transition-2026"><a href="https://echa.europa.eu/view-article/-/journal_content/title/echa-weekly-2-december-2026" rel="noopener" target="_blank">ECHA — EU guidance for transitioning to fluorine-free firefighting foams</a> <span class="ref-update-anchor" data-updated="Dec 6"></span><div class="trending-meta">ECHA availability notice · Links to updated guidance in all EU languages · <a href="file:///C:/Users/ehartley/.codex/visualizations/2026/11/15/01a1e011-0303-77b3-886a-8b63ab2799f1/PFAS-Tracker-Dec-6-2026-review.html#intl-eu-afff" style="color:#0a4f6f;">Related tracker card →</a></div></li>
 <li id="ref-ukhsa-industrial-review-2026">
 <a href="https://www.gov.uk/government/publications/the-health-impacts-from-industrial-sources-of-pfas-a-rapid-review" rel="noopener" target="_blank">UKHSA — Health Impacts from Industrial Sources of PFAS: Rapid Review</a>
 <span class="ref-date-added" style="font-size:11px; font-weight:400; color:#6b7c8c; font-style:italic; margin-left:6px;">(added Sept. 27, 2026)</span>
